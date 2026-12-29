@@ -1,0 +1,32 @@
+{
+ "dev": [
+  {"q": "How far ahead does online booking open?", "expected": "appointments#Booking an appointment"},
+  {"q": "What happens after three missed appointments?", "expected": "appointments#Missed appointments"},
+  {"q": "Is the first copy of medical records free?", "expected": "records#Requesting a copy of records"},
+  {"q": "When does an account lock after failed sign-in attempts?", "expected": "security#Passwords and sign-in"},
+  {"q": "What is the response target for priority 1?", "expected": "it_support#Priority levels"},
+  {"q": "How quickly is a complaint acknowledged?", "expected": "feedback#Making a complaint"},
+  {"q": "Where can I park my car?", "expected": null},
+  {"q": "What is the capital of France?", "expected": null},
+  {"q": "How much annual leave do nurses get?", "expected": null},
+  {"q": "Which football team won last night?", "expected": null}
+ ],
+ "test": [
+  {"q": "How much notice should I give to cancel?", "expected": "appointments#Cancelling an appointment"},
+  {"q": "How do I arrange an interpreter for a patient?", "expected": "appointments#Interpreters"},
+  {"q": "Can I tell a relative about a patient's results?", "expected": "records#Sharing with family"},
+  {"q": "What do we do if a patient says their record is wrong?", "expected": "records#Correcting a mistake"},
+  {"q": "How long are scanned paper letters kept?", "expected": "records#Retention"},
+  {"q": "My work phone was stolen, what now?", "expected": "security#Lost or stolen devices"},
+  {"q": "I got a strange message with a link in it", "expected": "security#Suspicious email"},
+  {"q": "Who should be told about a data breach?", "expected": "security#Data breaches"},
+  {"q": "What are the service desk opening hours?", "expected": "it_support#Contacting the service desk"},
+  {"q": "What should staff use when the clinical system is unavailable?", "expected": "it_support#System downtime"},
+  {"q": "How early should managers request accounts for a new employee?", "expected": "it_support#New starters"},
+  {"q": "How long does a complaint investigation take?", "expected": "feedback#Investigating"},
+  {"q": "Does the canteen serve vegetarian food?", "expected": null},
+  {"q": "What is the salary of a receptionist?", "expected": null},
+  {"q": "Can you recommend a good film?", "expected": null},
+  {"q": "What dose of paracetamol should a patient take?", "expected": null}
+ ]
+}
